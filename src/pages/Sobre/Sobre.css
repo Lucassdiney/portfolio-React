@@ -1,0 +1,62 @@
+/* === Seção geral === */
+.sobre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap; /* adapta no celular */
+  background-color: #111;
+  color: #f1f1f1;
+  padding: 80px 20px;
+  text-align: left;
+}
+
+/* === Texto === */
+.sobre h1 {
+  font-size: 2.2rem;
+  color: #61dafb; /* azul React */
+  margin-bottom: 20px;
+}
+
+.sobre p {
+  max-width: 600px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.sobre strong {
+  color: #fff;
+}
+
+/* === Imagem === */
+.me {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #61dafb;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.me:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #61dafb88;
+}
+
+/* === Responsividade === */
+@media (max-width: 768px) {
+  .sobre {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sobre p {
+    text-align: center;
+  }
+
+  .me {
+    width: 200px;
+    height: 200px;
+  }
+}

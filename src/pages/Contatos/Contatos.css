@@ -1,0 +1,55 @@
+/* ===== Rodapé ===== */
+footer {
+  background-color: #111;
+  color: #f1f1f1;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(75, 74, 74, 0.5);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* ===== Título ===== */
+footer h3 {
+    padding-top: 10px;
+    font-size: 2rem;
+    color: #61dafb;
+    margin-bottom: 40px;
+}
+
+/* ===== Container dos ícones ===== */
+.aplicativos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding-bottom: 20px;
+}
+
+/* ===== Cada app individual ===== */
+.app img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #808080;
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(97, 218, 251, 0.15);
+}
+
+.app img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px rgba(97, 218, 251, 0.35);
+  background-color: #222;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  footer h3 {
+    font-size: 1.6rem;
+  }
+
+  .app img {
+    width: 45px;
+    height: 45px;
+  }
+}
